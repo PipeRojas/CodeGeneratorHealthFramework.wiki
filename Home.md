@@ -4,14 +4,14 @@ Welcome to the CodeGeneratorHealthFramework wiki!
 
 # **MANUAL DE USO DE PLATAFORMA GENÉRICA PARA EL DESARROLLO DE APLICACIONES DE E-HEALTH Y M-HEALTH**
 
-##**INTRODUCCIÓN**
+## **INTRODUCCIÓN**
 
 En este documento se quiere evidenciar los pasos a seguir para el uso de la PLATAFORMA GENERICA de aplicaciones de salud con la cual se pueden generar automáticamente aplicaciones para el uso del diagnóstico, tratamiento y análisis estadístico de una gran cantidad de enfermedades y donde simplemente será necesario definir la estructura de datos requerida para dichas aplicaciones. Como resultado se obtendrá una aplicación lista para su despliegue en la nube con herramientas como Heroku, lista además para ser integrada a una base de datos externa que cumpla con la estructura de datos definida y dicha aplicación estará enfocada en servicios web usados por clientes web diseñados para tres actores principales:
 * El Paciente: quien podrá hacer registro de los diagnósticos que haga por su cuenta y podrá ver su avance en dichos diagnósticos.
 * El Doctor: quien podrá consultar los diagnósticos realizados por los pacientes, así como ver sus avances, y además enviar comentarios al paciente de acuerdo a su evolución para aconsejarlo en pro de mantener una buena salud.
 * El investigador: quien podrá consultar los datos conjunto de todos los pacientes registrados en la aplicación, dichos datos están anonimizados para mantener la seguridad de los datos de cada paciente.
 
-##**REQUERIMIENTOS INICIALES**
+## **REQUERIMIENTOS INICIALES**
 
 * Cuenta activa en GitHub y Heroku
 * git [(descargar)](https://git-scm.com/downloads)
@@ -21,16 +21,16 @@ En este documento se quiere evidenciar los pasos a seguir para el uso de la PLAT
 * Eclipse IDE [ (descargar)](https://www.eclipse.org/downloads/)
 * xText Eclipse Plugin [(descargar e instalar)](https://eclipse.org/Xtext/download.html)
 
-##**DESCARGA Y USO DE LA PLATAFORMA**
+## **DESCARGA Y USO DE LA PLATAFORMA**
 
-1.**Descargar el Repositorio:**
+1. **Descargar el Repositorio:**
 Ingresamos desde cualquier navegador al sitio: [Plataforma para aplicaciones de eHealth y mHealth](https://github.com/PipeRojas/CodeGeneratorHealthFramework) y clonamos el repositorio en cualquier carpeta de nuestro equipo:
 ![Primer paso](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/1.png)
 
 En la consola usamos el comando git clone <Link al Repositorio>
 ![Paso 2](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/2.png)
 
-2.**Copiar la plantilla sin código a otro directorio**
+2. **Copiar la plantilla sin código a otro directorio**
 Dentro del directorio creado encontraremos el WorkSpace de Eclipse de la plataforma, la definición de la gramática del Lenguaje de Dominio Especifico usado y un archivo comprimido con una plantilla a la que agregaremos el código generado más adelante, por ahora debemos descomprimir dicho archivo en un directorio diferente:
 
 ![Paso 3](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/3.png)
@@ -44,7 +44,7 @@ Dicho proyecto está realizado con Maven, así que podremos abrirlo con cualquie
 ![Paso 5](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/5.png)
 ![Paso 6](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/6.png)
 
-3.**Generar el código necesario usando la plataforma**
+3. **Generar el código necesario usando la plataforma**
 Ahora, usando el IDE Eclipse y el plugin para xText (debe estar instalado para este punto, de lo contrario revisar sección de REQUERIMIENTOS INICIALES)
 Importamos el proyecto al WorkSpace de nuestra preferencia:
 
@@ -100,7 +100,7 @@ Ahora se define la entidad principal de datos (definida con el token “principa
 Luego de definir los requerimientos de la aplicación a nivel de datos, cuando guardamos los cambios del archivo, se generan las fuentes necesarias para que la aplicación funcione:
 ![Paso 27](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/27.png)
 
-4.**Copiar las fuentes generadas a su respectivo lugar en el proyecto en NetBeans**
+4. **Copiar las fuentes generadas a su respectivo lugar en el proyecto en NetBeans**
 Ahora copiamos las fuentes, primero, la existente en la carpeta “com” la combinamos con su homónima en el proyecto en NetBeans, para efectos practicos, esto lo hacemos desde la sección Files en NetBeans:
 ![Paso 28](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/28.png)
 
@@ -113,7 +113,7 @@ Luego de hacer esto, nuestro proyecto en NetBeans tiene todo lo necesario para f
 Para comprobar que funciona ingresamos a la dirección localhost:8080 desde cualquier navegador en el PC:
 ![Paso 31](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/31.png)
 
-5.**Desplegar el proyecto en la nube con Heroku**
+5. **Desplegar el proyecto en la nube con Heroku**
 * Entrar a la página de heroku ([Heroku](https://www.heroku.com/), escooger la opción de crear una nueva aplicación y poner el nombre que deseamos.
 * Crear una nueva carpeta en la que se va a crear el proyecto para desplegar, para esto nos ubicamos en el directorio deseado y creamos la carpeta desde la terminal:
     *  cd DirectorioDeseado
