@@ -25,4 +25,4 @@ En este documento se quiere evidenciar los pasos a seguir para el uso de la PLAT
 
 1. **Descargar el Repositorio:**
 Ingresamos desde cualquier navegador al sitio: [Plataforma para aplicaciones de eHealth y mHealth](https://github.com/PipeRojas/CodeGeneratorHealthFramework) y clonamos el repositorio en cualquier carpeta de nuestro equipo:
-[Paso 1](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/1.png)
+![Primer paso](https://github.com/AlejandraZamora/HealthImages/blob/master/imagenes/1.png)
