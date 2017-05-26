@@ -15,7 +15,7 @@ En este documento se quiere evidenciar los pasos a seguir para el uso de la PLAT
 
 * Cuenta activa en GitHub y Heroku
 * git [(descargar)](https://git-scm.com/downloads)
-* maven [(descargar)](https://maven.apache.org/download.cgi)er)
+* maven [(descargar)](https://maven.apache.org/download.cgi)
 * bower [(descargar)](https://bower.io/#install-bower)
 * heroku [(descargar)](https://devcenter.heroku.com/articles/heroku-cli)
 * Eclipse IDE [ (descargar)](https://www.eclipse.org/downloads/)
