@@ -11,16 +11,6 @@ En este documento se quiere evidenciar los pasos a seguir para el uso de la PLAT
 * El Doctor: quien podrá consultar los diagnósticos realizados por los pacientes, así como ver sus avances, y además enviar comentarios al paciente de acuerdo a su evolución para aconsejarlo en pro de mantener una buena salud.
 * El investigador: quien podrá consultar los datos conjunto de todos los pacientes registrados en la aplicación, dichos datos están anonimizados para mantener la seguridad de los datos de cada paciente.
 
-## **REQUERIMIENTOS INICIALES**
-
-* Cuenta activa en GitHub y Heroku
-* git [(descargar)](https://git-scm.com/downloads)
-* maven [(descargar)](https://maven.apache.org/download.cgi)
-* bower [(descargar)](https://bower.io/#install-bower)
-* heroku [(descargar)](https://devcenter.heroku.com/articles/heroku-cli)
-* Eclipse IDE [ (descargar)](https://www.eclipse.org/downloads/)
-* xText Eclipse Plugin [(descargar e instalar)](https://eclipse.org/Xtext/download.html)
-
 ## **DESCARGA Y USO DE LA PLATAFORMA**
 
 1. **Descargar el Repositorio:**
